@@ -35,8 +35,7 @@ var APP_DATA = {
           "rotation": 0,
           "target": "1-02"
         }
-      ],
-      
+      ],      
        "webHotspots": [
         {
           "yaw": -2.2272891611916847,
@@ -51,16 +50,14 @@ var APP_DATA = {
           "title": "8.1. LAS FORMACIONES DE LA FACIES URGON"
         }
       ],
-
       "homeHotspots": [
         {
           "yaw": 2.8251841261301054,
           "pitch": -0.7400632041041586,
           "url": "https://louclimber.github.io/Portada/", 
-          "title": "Portada", 
+          "title": "Portada"
         },
       ],
-
       "infoHotspots": [],
     },
     {
